@@ -1,0 +1,33 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+**/credentials*
+**/*secret*
+
+# Data / model artifacts (never part of this showcase)
+# (extension-based, so they don't catch the source dir src/data/)
+*.csv
+*.parquet
+*.pkl
+*.pt
+*.pth
+*.h5
+*.npy
+*.npz
+/logs/
+/out/
+/models/
+
+# Python / env / IDE / OS
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

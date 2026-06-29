@@ -1,0 +1,23 @@
+{
+  "_comment": "Sample config for the config-driven allocator (src/allocation/allocator_dynamic.py). Symbols and weights are PLACEHOLDERS for illustration only.",
+  "risk": {
+    "equity_fraction": 0.95,
+    "min_cash_buffer_pct": 0.05,
+    "max_leverage": 1.0,
+    "default_min_order_usd": 25.0
+  },
+  "execution": {
+    "order_type": "moc",
+    "time_in_force": "day",
+    "submit_after": "15:30",
+    "cancel_cutoff": "15:49",
+    "place_by_default": false
+  },
+  "symbols": {
+    "AAA": { "weight": 0.10, "max_pos_pct": 0.15, "min_order_usd": 75, "moc": true },
+    "BBB": { "weight": 0.10, "max_pos_pct": 0.15, "min_order_usd": 75, "moc": true },
+    "CCC": { "weight": 0.05, "max_pos_pct": 0.12, "min_order_usd": 50, "moc": true },
+    "DDD": { "weight": 0.05, "max_pos_pct": 0.10, "min_order_usd": 50, "moc": true },
+    "EEE": { "weight": 0.05, "max_pos_pct": 0.08, "min_order_usd": 25, "moc": true }
+  }
+}

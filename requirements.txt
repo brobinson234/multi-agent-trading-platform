@@ -1,0 +1,16 @@
+# Core
+numpy
+pandas
+scikit-learn
+
+# Deep-RL policies (Tier 1)
+torch
+
+# Oversight agents (Tier 3) — Anthropic / Claude agentic loop
+anthropic
+
+# Infrastructure
+python-dotenv
+requests
+pyarrow        # parquet cache
+matplotlib     # evaluation charts
